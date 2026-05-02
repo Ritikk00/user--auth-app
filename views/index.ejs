@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+        <%= title %>
+    </title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 2rem;
+            background: #f7f9fc;
+            color: #111;
+        }
+
+        .card {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 25px rgba(17, 24, 39, 0.08);
+            max-width: 640px;
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        ul {
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>User Auth API</h1>
+        <p>
+            <%= description %>
+        </p>
+        <ul>
+            <li>POST /api/auth/register</li>
+            <li>POST /api/auth/login</li>
+            <li>GET /api/users/me</li>
+        </ul>
+        <p>Use a Bearer token in the <strong>Authorization</strong> header for protected requests.</p>
+    </div>
+</body>
+
+</html>
